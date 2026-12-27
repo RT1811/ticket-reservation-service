@@ -27,7 +27,7 @@ From the project root, build the executable JAR. The build also runs the automat
 Start the server on either platform.
 
 ```sh
-java -jar target/ticket-reservation-service-0.1.0-SNAPSHOT.jar
+java -jar target/ticket-reservation-service-0.1.0.jar
 ```
 
 Open [http://localhost:8080/](http://localhost:8080/) to check that the server responds. You should see `Ticket Reservation Service is running.` Press Ctrl+C in the server terminal to stop it.
