@@ -28,7 +28,7 @@ public class EventController {
         return new EventResponse(
                 event.id(),
                 event.name(),
-                event.availableSeats()
+                event.availableSeats() + 1
         );
     }
 }
